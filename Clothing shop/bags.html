@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Bags</title>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: #f7f7f7;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+    }
+
+    .card {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-8px);
+    }
+
+    .card img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .card-content {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .card-content h3 {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+        color: #222;
+    }
+
+    .price {
+        font-size: 1.1rem;
+        font-weight: bold;
+        color: #d4a017;
+        margin-bottom: 12px;
+    }
+
+    .buy-btn {
+        background: #222;
+        color: white;
+        padding: 8px 18px;
+        border-radius: 20px;
+        text-decoration: none;
+        font-size: 0.9rem;
+        transition: background 0.3s;
+    }
+
+    .buy-btn:hover {
+        background: #d4a017;
+    }
+</style>
+</head>
+<body>
+
+<h1 style="text-align:center; margin-bottom: 25px;">Our Luxury Bags</h1>
+
+<div class="products">
+    <div class="card">
+        <img src="images/download (15).webp" alt="Leather Bag">
+        <div class="card-content">
+            <h3>Elegant Leather Bag</h3>
+            <div class="price">$120</div>
+            <a href="#" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/download (13).webp" alt="Hand Bag">
+        <div class="card-content">
+            <h3>Classic Hand Bag</h3>
+            <div class="price">$90</div>
+            <a href="#" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/download (14).webp" alt="Modern Tote">
+        <div class="card-content">
+            <h3>Modern Tote</h3>
+            <div class="price">$140</div>
+            <a href="#" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+
+
+    <div class="card">
+        <img src="images/OIP (5).webp" alt="Modern Tote">
+        <div class="card-content">
+            <h3>Modern Tote</h3>
+            <div class="price">$140</div>
+            <a href="#" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+</div>
+
+
+<br>
+
+<div class="products">
+    <div class="card">
+        <img src="images/OIP (34).webp" alt="Leather Bag">
+        <div class="card-content">
+            <h3>Elegant Leather Bag</h3>
+            <div class="price">$120</div>
+            <a href="#" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/OIP (35).webp" alt="Hand Bag">
+        <div class="card-content">
+            <h3>Classic Hand Bag</h3>
+            <div class="price">$90</div>
+            <a href="#" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/OIP (36).webp" alt="Modern Tote">
+        <div class="card-content">
+            <h3>Modern Tote</h3>
+            <div class="price">$140</div>
+            <a href="#" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+
+
+    <div class="card">
+        <img src="images/OIP (37).webp" alt="Modern Tote">
+        <div class="card-content">
+            <h3>Modern Tote</h3>
+            <div class="price">$140</div>
+            <a href="#" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+</div>
+</body>
+</html>

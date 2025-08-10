@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> 
+    <style>
+        .product-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.product-card {
+  width: 250px;
+  height: 320px;
+  perspective: 1000px;
+}
+
+.product-front, .product-back {
+  width: 100%;
+  height: 100%;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  position: absolute;
+  backface-visibility: hidden;
+  transition: transform 0.8s;
+}
+
+.product-front {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-front img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+}
+
+.product-back {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: rotateY(180deg);
+  padding: 15px;
+}
+
+.product-card:hover .product-front {
+  transform: rotateY(180deg);
+}
+
+.product-card:hover .product-back {
+  transform: rotateY(360deg);
+}
+
+.product-back button {
+  background: #ff6f61;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+    </style>
+</head>
+<body>
+    
+    <div class="product-container">
+        <div class="product-card">
+          <div class="product-front">
+            <img src="images/download (6).webp" alt="Product">
+            <h3>Leather Bag</h3>
+          </div>
+          <div class="product-back">
+            <h3>Leather Bag</h3>
+            <p>High-quality leather, handmade.</p>
+            <p>$80.00</p>
+            <button>Buy Now</button>
+          </div>
+        </div>
+      
+        <div class="product-card">
+          <div class="product-front">
+            <img src="images/download (8).webp" alt="Product">
+            <h3>Casual Sneakers</h3>
+          </div>
+          <div class="product-back">
+            <h3>Casual Sneakers</h3>
+            <p>Comfortable & stylish design.</p>
+            <p>$55.00</p>
+            <button>Buy Now</button>
+          </div>
+        </div>
+        <div class="product-card">
+            <div class="product-front">
+              <img src="images/OIP (21).webp" alt="Product">
+              <h3>Leather Bag</h3>
+            </div>
+            <div class="product-back">
+              <h3>Leather Bag</h3>
+              <p>High-quality leather, handmade.</p>
+              <p>$80.00</p>
+              <button>Buy Now</button>
+            </div>
+          </div>
+      </div>
+
+      <br>  
+
+      <div class="product-container">
+        <div class="product-card">
+          <div class="product-front">
+            <img src="images/OIP (20).webp" alt="Product">
+            <h3>Leather Bag</h3>
+          </div>
+          <div class="product-back">
+            <h3>Leather Bag</h3>
+            <p>High-quality leather, handmade.</p>
+            <p>$80.00</p>
+            <button>Buy Now</button>
+          </div>
+        </div>
+      
+        <div class="product-card">
+          <div class="product-front">
+            <img src="images/OIP (22).webp" alt="Product">
+            <h3>Casual Sneakers</h3>
+          </div>
+          <div class="product-back">
+            <h3>Casual Sneakers</h3>
+            <p>Comfortable & stylish design.</p>
+            <p>$55.00</p>
+            <button>Buy Now</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-front">
+              <img src="images/OIP (23).webp "alt="Product">
+              <h3>Leather Bag</h3>
+            </div>
+            <div class="product-back">
+              <h3>Leather Bag</h3>
+              <p>High-quality leather, handmade.</p>
+              <p>$80.00</p>
+              <button>Buy Now</button>
+            </div>
+          </div>
+      </div>
+      
+      
+</body>
+</html>

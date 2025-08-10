@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f8f8;
+    }
+
+    .product-container {
+      display: flex;
+      flex-direction: row;
+      max-width: 1000px;
+      margin: 50px auto;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .product-image {
+      flex: 1;
+      object-fit: contain;
+    }
+
+    .product-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .product-info {
+      flex: 1;
+      padding: 30px;
+    }
+
+    .product-info h1 {
+      margin-bottom: 20px;
+      font-size: 32px;
+    }
+
+    .product-info p.description {
+      font-size: 18px;
+      color: #444;
+      margin-bottom: 20px;
+    }
+
+    .product-info p.price {
+      font-size: 24px;
+      color: #e91e63;
+      margin-bottom: 30px;
+    }
+
+    .product-info button {
+      padding: 12px 24px;
+      font-size: 16px;
+      background-color: #222;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .product-info button:hover {
+      background-color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="product-container">
+    <div class="product-image">
+      <img src="images/product-jpeg-500x500.webp" alt="Jacket">
+    </div>
+    <div class="product-info">
+      <h1>Stylish T-shirts</h1>
+      <p class="description">This T-shirt   is made of high-quality materials that keep you warm and stylish all season long. Available in all sizes.</p>
+      <p class="price">EGP 950</p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+
+  <!-- Suggested products row -->
+<div style="max-width: 1200px; margin: 50px auto;">
+    <h2 style="margin: 30px 0 20px;">You might also like</h2>
+    <div style="
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    ">
+      
+      <!-- Product Card 1 -->
+      <div style="
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        display: flex;
+        flex-direction: column;
+      ">
+        <img src="images/Stylish-Women-Autumn-T-Shirt-Tee-Round-Neck-Long-Sleeve-Print-Pullover-Outwear-Casual-tshirt-T.webp"
+         alt="Women's Jacket" style="width: 100%; height: 500px; object-fit: cover;">
+        <div style="padding: 10px; flex-grow: 1;">
+          <h3 style="font-size: 14px; margin: 0;">Stylish Women Autumn T Shirt Tee Round Neck Long Sleeve</h3>
+          <p style="color: #e91e63; margin: 8px 0;">EGP 650</p>
+        </div>
+        <div style="padding: 0 10px 10px;">
+          <button style="
+            width: 100%;
+            padding: 8px;
+            background-color: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+          ">Add to Cart</button>
+        </div>
+      </div>
+  
+      <!-- Product Card 2 -->
+      <div style="
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        display: flex;
+        flex-direction: column;
+      ">
+        <img src="images/OIP.jpg " alt="Men's Coat" style="width: 100%; height: 500px; object-fit: cover;">
+        <div style="padding: 10px; flex-grow: 1;">
+          <h3 style="font-size: 14px; margin: 0;">Stylish Premium Cotton T Shirt | Smart Eshop BD</h3>
+          <p style="color: #e91e63; margin: 8px 0;">EGP 550</p>
+        </div>
+        <div style="padding: 0 10px 10px;">
+          <button style="
+            width: 100%;
+            padding: 8px;
+            background-color: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+          ">Add to Cart</button>
+        </div>
+      </div>
+  
+      <!-- Product Card 3 -->
+      <div style="
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        display: flex;
+        flex-direction: column;
+      ">
+        <img src="images/OIP (12).webp" alt="Kids Jacket" style="width: 100%; height: 500px; object-fit: cover;">
+        <div style="padding: 10px; flex-grow: 1;">
+          <h3 style="font-size: 14px; margin: 0;">Dongli Printed Boys Round Neck T shirt</h3>
+          <p style="color: #e91e63; margin: 8px 0;">EGP 400</p>
+        </div>
+        <div style="padding: 0 10px 10px;">
+          <button style="
+            width: 100%;
+            padding: 8px;
+            background-color: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+          ">Add to Cart</button>
+        </div>
+      </div>
+  
+
+  
+    </div>
+  </div>
+  
+
+</body>
+</html>
